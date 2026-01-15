@@ -1,0 +1,5 @@
+{
+  "name": "FB Giveaway & Prediction Filter",
+  "description": "An intelligent tool to filter Facebook comments based on custom rules like correct match predictions, friend mentions, and engagement using Gemini AI.",
+  "requestFramePermissions": []
+}
